@@ -3,7 +3,7 @@
  "package": "httpagentparser",
  "version": "1.0.0",
  "title": "مكتبة httpagentparser للغة APL",
- "description": "مكتبة httpagentparser للغة APL. كلمات عربية للغة APL تلف حزمة httpagentparser.",
+ "description": "استخراج نظام التشغيل والمتصفح من سلسلة وكيل المستخدم بأسماء عربية: الأجهزة وتطبيقاتها.",
  "entry": "httpagentparser_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
