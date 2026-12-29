@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة httpagentparser للغة APL
 
 مكتبة httpagentparser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `httpagentparser`.
